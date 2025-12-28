@@ -14,7 +14,7 @@ WWW=		https://caddyserver.com
 
 LICENSE=	APACHE20
 
-BUILD_DEPENDS=	xcaddy:www/xcaddy
+BUILD_DEPENDS=	xcaddy:www/xcaddy git:devel/git
 
 USES=		go:no_targets
 
